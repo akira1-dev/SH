@@ -1,0 +1,23 @@
+<div class="collapse m-1" id="pyToggle">
+    <div class="card bg-dark border border-dark">
+        <div class="card-body">
+            <button class="btn btn-danger w-75 mt-1" data-bs-toggle="modal" data-bs-target="#py-funda">Python Fundamentals</button>
+            <div class="modal fade slide-right" id="py-funda">
+                <div class="modal-dialog modal-fullscreen">
+                    <div class="modal-content">
+                        <div class="modal-header bg-danger">
+                            <h4 class="modal-title text-white">Python Ethical Hacking</h4>
+                            <button class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body bg-dark text-white">
+                            <p class="text-start" id="pyfunda"></p>
+                        </div>
+                        <div class="modal-footer bg-danger">
+                            <button class="btn btn-outline-dark w-100" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
