@@ -12,7 +12,7 @@
 <body class="bg-dark">
 <div class="text-center bg-dark">
     <header class="p-3 d-flex justify-content-between bg-primary text-white" style="position: sticky; top: 0; right: 0;">
-        <h2><i class="fas fa-book"></i> StudyHub</h2>
+        <h2><i class="fas fa-book"></i> <a href="app.html">StudyHub</a></h2>
         <button class="btn btn-outline-light rounded" data-bs-toggle="offcanvas" data-bs-target="#offcanvas-nav"><i class="fas fa-bars"></i></button>
         
         <div class="offcanvas offcanvas-start bg-primary text-white text-start" id="offcanvas-nav">
@@ -34,7 +34,7 @@
         </div>
     </header>
     <div class="mt-">
-        <button class="border border-light w-100"  data-bs-toggle="modal" data-bs-target="#abtApp">About this App</button>
+        <button class="border border-light w-100"  data-bs-toggle="modal" data-bs-target="#abtApp">About this WebApp</button>
         <div class="modal fade" id="abtApp" bata-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1">
             <div class="modal-dialog">
                 <div class="modal-content">
@@ -133,11 +133,28 @@
                         </div>
                     </div>
                 </div>
+                <button class="btn btn-primary p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#genmath"><i class="fas fa-square-root-alt"></i> General Mathematics</button>
+                <div class="modal fade slide-right" id="genmath">
+                    <div class="modal-dialog modal-fullscreen modal-dialog-scrollable">
+                        <div class="modal-content">
+                            <div class="modal-header bg-primary text-white">
+                                <h4 class="modal-title">General Mathematics</h4>
+                                <button class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+                            <div class="modal-body text-start bg-dark">
+                                <div class="text-white" id="genmath-lesson"></div>
+                            </div>
+                            <div class="modal-footer bg-primary">
+                                <button class="btn btn-outline-dark w-100" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 
                 
                 
                 
-                <button class="btn btn-primary p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development"><i class="fas fa-square-root-alt"></i> General Mathematics</button>
+                
                 <button class="btn btn-primary p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development"><i class="fas fa-desktop"></i> Fundamentals of Computer</button>
                 <button class="btn btn-primary p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development"><i class="fas fa-user"></i> Personal Development</button>
                 <button class="btn btn-primary p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development"><i class="fas fa-comments"></i> Komunikasyon sa Filipino</button>
@@ -229,14 +246,9 @@
                 <button class="btn btn-danger p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development"><i class="fab fa-java"></i> Java</button>
             </div>
             <br />
-            <h2 class="text-warning">Reviewer for 1st Quarter</h2>
+            <h2 class="text-warning">Reviewer for 2nd Quarter</h2>
             <div class="study-btn-area">
-                <button class="btn btn-outline-warning p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development">Empowerment Technologies</button>
-                <button class="btn btn-outline-warning p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development">Personal Development</button>
-                <button class="btn btn-outline-warning p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development">Komunikasyon sa Filipino</button>
-                <button class="btn btn-outline-warning p-2 w-75 mt-3" data-bs-toggle="modal" data-bs-target="#development">Design Program Logic</button>
-                <a href="reviewer/revhope.htm"><button class="btn btn-outline-warning p-2 w-75 mt-3">HOPE#1</button></a>
-                <a href="reviewer/revscience.htm"><button class="btn btn-outline-warning p-2 w-75 mt-3">Earth & Social Science</button></a>
+                <h2 class="text-center text-white border m-3">Soon!</h2>
             </div>
         </div>
     </div>
@@ -261,6 +273,7 @@
 <!-- PAGES JS-->
 <script src="pagesjs/oralcom.js"></script>
 <script src="pagesjs/emptech.js"></script>
+<script src="pagesjs/genmath.js"></script>
 <!-- PROG JS -->
 <script src="proggrm/forpy.js"></script>
 </body>
